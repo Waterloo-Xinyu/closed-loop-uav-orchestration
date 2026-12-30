@@ -1,0 +1,7 @@
+baseline,metric,difference_direction,effect,unit,ci_low,ci_high,p_raw,test,permutations,n_sequences,n_nonzero_sequence_differences,p_holm_6,significant_at_0_05
+link_aware_adaptive,success,ours_minus_baseline,2.659574468085113,percentage_points,0.8888888888888835,4.8888888888888875,0.00634765625,exact,4096,20,12,0.00634765625,True
+link_aware_adaptive,energy,ours_minus_baseline,-11.951223915082096,J,-15.827848575814947,-7.995826649028935,4.1961669921875e-05,exact,1048576,20,20,0.0001678466796875,True
+task_aware_single_domain,success,ours_minus_baseline,7.092198581560282,percentage_points,3.1248891843971633,11.521816219549793,0.00048828125,exact,4096,20,12,0.00146484375,True
+task_aware_single_domain,energy,ours_minus_baseline,-36.348179712202295,J,-48.28782701684947,-25.486930804769962,1.9073486328125e-06,exact,1048576,20,20,1.1444091796875e-05,True
+open_loop_fixed,success,ours_minus_baseline,4.255319148936176,percentage_points,1.7028985507246408,7.326562499999986,0.00048828125,exact,4096,20,12,0.00146484375,True
+open_loop_fixed,energy,ours_minus_baseline,-35.94315051865283,J,-43.266224991440644,-29.292762850484397,1.9073486328125e-06,exact,1048576,20,20,1.1444091796875e-05,True

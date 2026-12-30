@@ -1,0 +1,63 @@
+dataset:
+  root_dir: UAVDT
+  split: train
+  min_track_length: 180
+  search_window_frames: 130
+  confirmation_frames: 8
+  tracking_frames: 50
+  max_sequences: 20
+  max_episodes_per_sequence: 5
+  allowed_categories:
+  - 1
+  - 2
+  - 3
+timing:
+  inner_loop_dt_s: 0.1
+  orchestration_period_s: 1.0
+network:
+  total_bandwidth_hz: 20000000.0
+  noise_power_dbm: -96.0
+  tx_power_w: 1.25
+  spectral_efficiency_min: 0.25
+  spectral_efficiency_max: 6.5
+  bandwidth_floor: 0.001
+  latency_budget_ms: 250.0
+  edge_queue_ms_mean: 18.0
+  edge_queue_ms_std: 6.0
+energy:
+  sensing_j_per_sample: 0.08
+  local_light_j_per_inference: 0.45
+  local_heavy_j_per_inference: 1.35
+  edge_compute_j_per_inference: 0.6
+perception:
+  uav_count: 6
+  frame_payload_bits: 1000000.0
+  crop_payload_gain: 2200000.0
+  edge_inference_ms: 35.0
+  local_light_ms: 20.0
+  local_heavy_ms: 75.0
+  detection_threshold: 0.48
+  confirmation_threshold: 0.5
+  tracking_threshold: 0.4
+  max_consecutive_track_misses: 8
+  fallback_to_local_heavy: true
+roles:
+  roles:
+  - search
+  - search
+  - support
+  - support
+  - tracker
+  - tracker
+  role_quality_bonus:
+    search: 0.03
+    support: 0.05
+    tracker: 0.1
+  role_bandwidth_bonus:
+    search: 1.0
+    support: 1.1
+    tracker: 1.35
+evaluation:
+  random_seed: 0
+  save_dir: build/rerun
+  plot: false
